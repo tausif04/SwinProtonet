@@ -201,7 +201,6 @@ The project uses:
 
 - **Kvasir-v2** — primary labeled few-shot classification dataset.
 - **Kvasir-Capsule** — self-supervised pretraining and held-out-class evaluation.
-- **SEE-AI / KYU Capsule** — external evaluation dataset where configured.
 Datasets are **not included** in this repository.
 
 ---
